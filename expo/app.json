@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "Trappa ner",
+    "slug": "pbdb1bf6b4d854c789b6c2b8337f8a641",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "scheme": "pbdb1bf6b4d854c789b6c2b8337f8a641",
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "ios": {
+      "supportsTablet": false,
+      "requireFullScreen": true,
+      "bundleIdentifier": "app.lovable.forumcontentmanager.mn3wct"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "./plugins/lovable-android-min-sdk",
+      "expo-router",
+      "expo-asset",
+      "expo-status-bar",
+      "expo-web-browser",
+      "expo-image",
+      "expo-font",
+      "expo-secure-store"
+    ],
+    "android": {
+      "package": "app.lovable.forumcontentmanager.mn3wct"
+    }
+  }
+}
