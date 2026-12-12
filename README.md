@@ -1,50 +1,42 @@
-# Welcome to your Expo app 👋
+# Forum Content Manager
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+@connector:github:"GitHub API" Mitt repo: https://github.com/HannesAlexandersson/trappa-ner/
+jag behöver hjälp med ett issue . issuet är detta:
+rubrik:
+Forum 3 Delete old threads/posts
 
-## Get started
+Description:
+This needs a little more thought than simply adding a delete button.
+I'd recommend:
+Users can delete their own threads/replies.
+Potentially:
+Moderators/admins can delete other users' content.
+And instead of physically deleting immediately, I'd strongly consider a soft-delete field such as:
+deleted_at
+That gives you much better control later for moderation, reporting, auditability, etc.
+We should also decide whether deleting a thread deletes its replies or whether the thread becomes something like:
+This thread has been deleted.
+I would lean toward retaining the thread/reply records and hiding the content rather than cascading hard deletion.
 
-1. Install dependencies
+Så basicly behöver jag fixa så att användaren kan ta bort
 
-   ```bash
-   npm install
-   ```
+This project was built with [Lovable](https://lovable.dev).
 
-2. Start the app
+## Build with Lovable
 
-   ```bash
-   npx expo start
-   ```
+Continue developing this project in the [Lovable editor](https://lovable.dev/projects/bdb1bf6b-4d85-4c78-9b6c-2b8337f8a641).
 
-In the output, you'll find options to open the app in a
+- **Ship faster**: describe what you want to build and Lovable handles the code.
+- **Stay in sync**: every change made in Lovable is committed straight to this repository.
+- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## Development
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
 
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
+```sh
+git clone <this-repository-url>
+cd <repository-name>
+npm i
+npm run dev
 ```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
